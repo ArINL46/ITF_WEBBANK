@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ITF website</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <nav>
+            <p>68070046</p>
+            <h2>ITF Website</h2>
+            <p>Week 14</p>
+        </nav>
+        <div class="santa">
+            <img src="itf.image/santa.png" alt="santa">
+            <div class = "text_santa"> 
+                <h1>ITF Simple Bank</h1>
+                <p>Welcome to my first HTML + CSS + JS website</p>
+            </div>
+        </div>
+        <hr>
+        <section class="history">
+            <textarea id="trans_history"></textarea>
+
+        </section>
+        <div class = "Account-Finan">
+            <h2>Account Overview</h2>
+        </div>
+        <div class = "TextHead_1">
+            <img src="itf.image/user.png" alt="user" width="150px" height="150px">
+            <div class="Text">
+                <h3>Balance Information</h3>
+                <p>Name: Nichapat Lertputarat</p>
+                <p>Type: Saving Account</p>
+            </div>
+        </div>
+        <div class = "TextHead_3">
+            <img src="itf.image/briefcase.png" alt="balance" width="150px" height="150px">
+            <div class="Text">
+                <h3>Account Information</h3>
+                <label>Current Account Balance:</label>
+                <input type="number" id="account_input">
+                <label >Current Cash Balance:</label>
+                <input type="number" id="cash_input">
+                <button onclick="setBalances()">Change</button>
+            </div>
+        </div>
+        <div class = "TextHead_1">
+            <img src="itf.image/toolbox.png" alt="bank" width="150px" height="150px">
+            <div class="Text">
+                <h3>Bank Operation</h3>
+                <select id="operation">
+                    <option value="deposit">Deposit</option>
+                    <option value="withdraw">Withdraw</option>
+                </select>
+                <input type="number" id="operation_input" placeholder="Enter Amount">
+                <button onclick="proceedOperation()">Proceed</button>
+            </div>
+        </div>
+        <div class="Account-Finan">
+            <h2>Financial Tools</h2>
+        </div>
+        <div class="TextHead_2">
+            <img src="itf.image/gold.png" alt="gold">
+            <div class="Text">
+                <label>Currency Converter</label>
+                <p>Input Balance:</p>
+                <input type="number" placeholder="0">
+                <p>Output Balance:</p>
+                <p>input currency:</p>
+                <select id="select_convert">
+                    <option value="USD">USD</option>
+                    <option value="THB">THB</option>
+                </select>
+                <button onclick="Convert()">Convert</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
